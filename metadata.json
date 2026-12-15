@@ -1,0 +1,7 @@
+{
+  "name": "Nitin Fresh Vegetable",
+  "description": "Mobile-first farm fresh fruit and vegetable delivery application with customer ordering, quantity selections, live order tracking, and admin catalog management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
